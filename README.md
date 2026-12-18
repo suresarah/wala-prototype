@@ -9,6 +9,8 @@ A clickable prototype of the Wala pilot. It's built from the "Wala — warm rest
 - **Staged onboarding (exploration):** start with no account, see Elmwood, then give only what each trust ring needs, when you widen the ask (`screens-staged.js`).
 - **Neighborhood & community (exploration):** neighbor invite link, Elmwood board, give & get, pack walk, vouching, privacy, and a cold-start variant. Posting/offering is gated on ring 2, which links it to the staged flow.
 
+- **Ring 1 tester link (proposed MVP):** `/ring1/` runs tester mode with only the friends-and-family story (`ring1.js`, switched on by `?mvp=1`).
+
 It's plain HTML, CSS and JS, with no build step. Every screen has its own link, like `#/s/request` or `#/admin`.
 
 ## Collect tester profiles
